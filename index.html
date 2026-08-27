@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>소행성 피하기</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="instructions-overlay">
+        <div id="instructions-content">
+            <h2>소행성 피하기</h2>
+            <p>30초 동안 소행성을 피해서 살아남으세요!</p>
+            
+            <h3>조작법:</h3>
+            <ul>
+                <li><code>위쪽 방향키</code> - 전진</li>
+                <li><code>왼쪽 방향키</code> / <code>오른쪽 방향키</code> - 회전</li>
+            </ul>
+            
+            <button id="startButton">게임 시작</button>
+        </div>
+    </div>
+
+    <canvas id="gameCanvas"></canvas>
+    
+    <script src="script.js"></script>
+</body>
+</html>
